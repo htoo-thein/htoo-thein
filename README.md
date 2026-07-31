@@ -1,9 +1,10 @@
-# Hi there -- I’m Htoo
+# Hi there ~ I’m Htoo
 
 Full-stack developer currently focused on Android development.
 
 ## Tech Stack
 - PHP, Laravel
+- Kotlin, Android
 - Python, Django
 - JavaScript, React
 - Docker
