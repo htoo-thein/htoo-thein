@@ -1,18 +1,11 @@
 # Hi there ~ I’m Htoo
 
-Full-stack developer currently focused on Android development.
-
-## Tech Stack
-- PHP, Laravel
-- Kotlin, Android
-- Python, Django
-- JavaScript, React
-- Docker
-- PostgreSQL
+Welcome to my github
 
 ## Personal Projects
 - Htaleweaver – Content & writing platform (Django, Docker)
-- Martial Arts Gym App – Training tracking & membership management
+- Htaleweaver Engine - comprehensive, modular RPG engine
+- KibaKeyboard - keyboard widget that translates before sending
 
 ## Contact Details
 Email: hhhn.thein@gmail.com
